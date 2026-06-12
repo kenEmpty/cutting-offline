@@ -1,0 +1,83 @@
+{
+  "tools": [
+    {
+      "id": 1,
+      "name": "OSG SG-ESR",
+      "tool_type": "ドリル"
+    },
+    {
+      "id": 2,
+      "name": "OSG SG-ESS",
+      "tool_type": "ドリル"
+    },
+    {
+      "id": 3,
+      "name": "MOLDINO ESM-C",
+      "tool_type": "エンドミル"
+    },
+    {
+      "id": 4,
+      "name": "NACHI  G－S",
+      "tool_type": "ドリル"
+    }
+  ],
+  "sizes": [
+    {
+      "id": 2,
+      "tool_id": 2,
+      "diameter": 6.0,
+      "process": "",
+      "vc": 40.0,
+      "fz": 0.015,
+      "feed_method": "fz"
+    },
+    {
+      "id": 3,
+      "tool_id": 3,
+      "diameter": 10.0,
+      "process": "溝加工",
+      "vc": 80.0,
+      "fz": 0.04,
+      "feed_method": "fz"
+    },
+    {
+      "id": 4,
+      "tool_id": 3,
+      "diameter": 10.0,
+      "process": "肩加工",
+      "vc": 80.0,
+      "fz": 0.04,
+      "feed_method": "fz"
+    },
+    {
+      "id": 5,
+      "tool_id": 4,
+      "diameter": 10.0,
+      "process": "",
+      "vc": 30.0,
+      "fz": 0.2,
+      "feed_method": "fz"
+    },
+    {
+      "id": 7,
+      "tool_id": 1,
+      "diameter": 10.0,
+      "process": "",
+      "vc": 25.0,
+      "fz": 0.15,
+      "feed_method": "f"
+    }
+  ],
+  "materials": [
+    {
+      "tool_id": 1,
+      "material": "SS400",
+      "vc": 30.0
+    },
+    {
+      "tool_id": 1,
+      "material": "S45C",
+      "vc": 25.0
+    }
+  ]
+}
